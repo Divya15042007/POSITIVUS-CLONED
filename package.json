@@ -1,0 +1,43 @@
+{
+  "name": "positivus",
+  "version": "1.0.0",
+  "description": "A modern, responsive landing page for a digital marketing agency built with HTML and CSS.",
+  "main": "contact.js",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./styles/input.css -o ./styles/output.css --minify",
+    "watch:css": "tailwindcss -i ./styles/input.css -o ./styles/output.css --watch",
+    "start": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Divya15042007/POSITIVUS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Divya15042007/POSITIVUS/issues"
+  },
+  "homepage": "https://github.com/Divya15042007/POSITIVUS#readme",
+  "devDependencies": {
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24",
+    "tailwindcss": "^3.4.8"
+  },
+  "dependencies": {
+    "baseline-browser-mapping": "^2.8.32",
+    "browserslist": "^4.28.0",
+    "caniuse-lite": "^1.0.30001757",
+    "electron-to-chromium": "^1.5.263",
+    "escalade": "^3.2.0",
+    "fraction.js": "^5.3.4",
+    "nanoid": "^3.3.11",
+    "node-releases": "^2.0.27",
+    "normalize-range": "^0.1.2",
+    "picocolors": "^1.1.1",
+    "postcss-value-parser": "^4.2.0",
+    "source-map-js": "^1.2.1",
+    "update-browserslist-db": "^1.1.4"
+  }
+}
